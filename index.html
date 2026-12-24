@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#E8F1EB">
-  <title>RTB BINGO</title>
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23267455'/%3E%3Ctext x='32' y='34' text-anchor='middle' dominant-baseline='middle' fill='white' font-family='Arial,sans-serif' font-size='25' font-weight='900' letter-spacing='-1'%3ERTB%3C/text%3E%3C/svg%3E">
+  <meta name="theme-color" content="#f2ebff">
+  <title>BINGO</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Crect%20width%3D%22100%22%20height%3D%22100%22%20fill%3D%22%2391e6bc%22%20rx%3D%2226%22%2F%3E%3Cpath%20d%3D%22M43%2010Q50%20-2%2057%2010L68%2028%2089%2032Q102%2035%2093%2046L78%2062%2081%2084Q82%2096%2069%2091L50%2081%2030%2091Q17%2096%2019%2082L22%2062%207%2046Q-2%2035%2011%2032L32%2028Z%22%20fill%3D%22%23ffda65%22%20stroke%3D%22%23493655%22%20stroke-width%3D%224%22%2F%3E%3Cpath%20d%3D%22M11%2043Q8%2038%2015%2038L35%2034%2047%2013%22%20stroke%3D%22%23fff5ba%22%20stroke-width%3D%225%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%2F%3E%3Cg%20fill%3D%22%23ff9294%22%3E%3Cellipse%20cx%3D%2229%22%20cy%3D%2257%22%20rx%3D%227%22%20ry%3D%224%22%2F%3E%3Cellipse%20cx%3D%2271%22%20cy%3D%2257%22%20rx%3D%227%22%20ry%3D%224%22%2F%3E%3C%2Fg%3E%3Cg%20fill%3D%22%23493655%22%3E%3Cellipse%20cx%3D%2235%22%20cy%3D%2247%22%20rx%3D%224%22%20ry%3D%226%22%2F%3E%3Cellipse%20class%3D%22eye%22%20cx%3D%2265%22%20cy%3D%2247%22%20rx%3D%224%22%20ry%3D%226%22%2F%3E%3C%2Fg%3E%3Cpath%20d%3D%22M44%2054Q50%2064%2056%2054%22%20fill%3D%22none%22%20stroke%3D%22%23493655%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fsvg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=IBM+Plex+Sans+Thai:wght@400;500;600&display=swap" rel="stylesheet">
@@ -15,7 +15,20 @@
 .ticket{position:relative;container-type:inline-size;background:var(--paper);border:1px solid #C3D3C7;border-radius:20px;box-shadow:0 12px 32px #164B3B0E;overflow:hidden}.ticket-main{padding:18px}.letters{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:7px;margin:8px 0 14px;text-align:center}.letter{color:var(--column);min-width:0}.letter b{display:block;font-family:var(--display);font-size:clamp(44px,17vw,86px);font-size:20cqw;font-weight:800;line-height:.9;letter-spacing:-.04em}.letter small{display:block;margin-top:9px;font-family:var(--display);font-weight:600;font-size:11px;letter-spacing:.01em}.letter:nth-child(1){--column:var(--red)}.letter:nth-child(2){--column:var(--blue)}.letter:nth-child(3){--column:var(--green)}.letter:nth-child(4){--column:var(--gold)}.letter:nth-child(5){--column:var(--purple)}.grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:7px}.cell{position:relative;isolation:isolate;display:grid;place-items:center;aspect-ratio:1;min-width:0;padding:0;border:1px solid #D9E2D8;border-radius:10px;background:#F7F9F4;color:var(--ink);font-family:var(--display);font-size:clamp(21px,6vw,29px);font-weight:700;font-variant-numeric:tabular-nums;line-height:1;cursor:pointer;transition:background .15s,border-color .15s,color .15s}.cell::before{content:'';position:absolute;z-index:-1;inset:4px;border-radius:50%;background:var(--column);opacity:0;transform:scale(.8);transition:transform .18s cubic-bezier(.16,1,.3,1),opacity .15s}.cell:hover:not(:disabled):not(.free):not(.marked){background:#EAF0E7;border-color:#94B5A1}.cell:active:not(:disabled):not(.free){transform:scale(.95)}.cell.marked{color:white;border-color:transparent;background:#EDF2E9}.cell.marked::before{opacity:1;transform:scale(1)}.cell.last-tapped:not(.winning){border-color:var(--column)}.cell.free{cursor:default;color:var(--ink);background:var(--mint);border:1px solid #B9D4BD}.cell.free::before{display:none}.free-art{display:grid;justify-items:center;gap:1px}.free-art svg{display:block;width:clamp(28px,8vw,43px);height:auto}.free-art span{font:600 11px/1.2 var(--body)}.cell.winning{background:#FCF2D9;color:#574013;border-color:#DEBD69}.cell.winning::before{background:var(--sun)}.cell.stamped{animation:stamp .2s cubic-bezier(.16,1,.3,1)}@keyframes stamp{from{transform:scale(.88)}to{transform:scale(1)}}
 .ticket-stub{position:relative;display:flex;align-items:center;justify-content:space-between;gap:12px;border-top:1px dashed #AEC5B4;padding:16px 18px;background:#F7F9F3;font-size:12px;color:var(--muted)}.ticket-stub::before,.ticket-stub::after{content:'';position:absolute;top:-7px;width:12px;height:12px;background:var(--table);border:1px solid #C3D3C7;border-radius:50%}.ticket-stub::before{left:-7px}.ticket-stub::after{right:-7px}.stub-note{display:flex;align-items:center;gap:6px}.stub-note svg{width:15px;height:15px;fill:var(--sun);stroke:var(--gold);stroke-width:1.5}.marked-count{color:var(--ink);white-space:nowrap}.marked-count b{font-family:var(--display);font-size:16px;font-weight:700}.progress-section{margin-top:19px;padding:0 2px}.progress-row{display:flex;align-items:center;justify-content:space-between;gap:10px}.status{font-size:14px;font-weight:500;line-height:1.6}.status.win{color:var(--green);font-weight:600}.progress-count{font:600 15px/1 var(--display);white-space:nowrap}.progress-track{display:flex;gap:5px;margin-top:10px}.progress-step{height:5px;flex:1;border-radius:3px;background:#C8D9CC;transition:background .15s}.progress-step.filled{background:var(--green)}.progress-track.complete .progress-step{background:var(--gold)}.progress-caption{margin:7px 0 0;font-size:12px;color:var(--muted)}.last-action{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:56px;margin-top:14px;border-top:1px solid #C4D7C9;font-size:13px;color:var(--muted)}.last-action strong{color:var(--ink);font-weight:600}.undo-button{display:flex;align-items:center;gap:5px;min-height:44px;padding:8px 0 8px 8px;border:0;background:transparent;color:var(--ink);font-size:13px;font-weight:500;cursor:pointer}.undo-button svg{width:16px;height:16px;stroke-width:1.8}.undo-button:hover:not(:disabled){text-decoration:underline;text-underline-offset:4px}.foot{display:flex;justify-content:center;align-items:center;gap:5px;margin:17px 0 0;color:var(--muted);font-size:12px;text-align:center;line-height:1.6}.foot svg{width:13px;height:13px;flex-shrink:0;stroke-width:1.7}.storage-note{font-size:12px;color:var(--red);text-align:center}.board-scroll{overflow-x:auto;scrollbar-color:#89AD96 var(--table);scrollbar-width:thin}.scroll-hint{margin:10px 0 0;color:var(--muted);font-size:12px;text-align:center}
 body.dialog-open{overflow:hidden}.sheet{width:min(440px,calc(100% - 28px));max-height:calc(100svh - 48px);margin:auto;padding:26px;border:1px solid #BDCFBF;border-radius:22px;background:var(--paper);color:var(--ink);box-shadow:0 24px 70px #10332533;font:400 14px/1.75 var(--body);overflow-y:auto}.sheet::backdrop{background:#0D352B80}.sheet-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:20px}.sheet-head h2{margin:0;font-size:24px;font-weight:600;letter-spacing:-.025em}.sheet ol{margin:0;padding-left:23px}.sheet li{padding-left:5px;margin-bottom:18px;color:var(--muted)}.sheet li::marker{color:var(--green);font-family:var(--display);font-weight:700}.sheet li strong{display:block;margin-bottom:3px;color:var(--ink);font-weight:600}.sheet p{color:var(--muted);margin:0 0 24px}.dialog-actions{display:flex;gap:10px;margin-top:24px}.dialog-actions button{flex:1;min-height:48px;padding:11px;border:1px solid var(--ink);border-radius:10px;font-size:14px;font-weight:500;cursor:pointer}.primary{background:var(--ink);color:var(--paper)}.primary:hover{background:#23634C}.secondary{background:transparent;color:var(--ink)}.secondary:hover{background:var(--table)}.sheet[open]{animation:sheet-enter .2s cubic-bezier(.16,1,.3,1)}@keyframes sheet-enter{from{transform:translateY(14px);opacity:.5}to{transform:translateY(0);opacity:1}}
-.confetti{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:10}.confetti i{position:absolute;top:-20px;width:8px;height:14px;border-radius:2px;animation:fall var(--duration,2600ms) linear both}.celebration-label{position:absolute;top:40%;left:50%;width:min(310px,calc(100% - 48px));padding:27px 18px;border:2px solid var(--sun);border-radius:20px;color:var(--paper);background:var(--ink);text-align:center;box-shadow:0 16px 45px #10332544;transform:translate(-50%,-50%);animation:bingo-reveal 2200ms cubic-bezier(.16,1,.3,1) both}.celebration-label strong{display:block;color:var(--sun);font:800 clamp(48px,14vw,68px)/1 var(--display);letter-spacing:-.04em}.celebration-label span{display:block;margin-top:12px;font-size:14px}@keyframes bingo-reveal{0%{transform:translate(-50%,-50%) scale(.8) rotate(-4deg);opacity:0}15%,75%{transform:translate(-50%,-50%) scale(1);opacity:1}100%{transform:translate(-50%,-50%) scale(1.04);opacity:0}}@keyframes fall{to{transform:translate(var(--drift),105vh) rotate(var(--turn));opacity:0}}
+.confetti{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:10;animation:night 4s both}
+@keyframes night{0%,100%{background:transparent}15%,78%{background:#321b52aa}}
+.confetti canvas{position:absolute;width:100%;height:100%}
+.jackpot{position:absolute;left:50%;top:46%;width:min(88vw,440px,108svh);text-align:center;translate:-50% -50%;animation:ta-da 3.6s both}
+.jackpot .buddy{width:62%;margin:0 auto -6%;z-index:0;animation:cheer .7s ease-in-out infinite alternate}
+.jackpot .letters{margin:0;gap:0;filter:drop-shadow(0 4px 0 #493655) drop-shadow(0 0 8px #fff9ba)}
+.jackpot .letter{animation:hop .68s ease-in-out infinite alternate}
+.jackpot .letter svg{max-width:none}
+.jackpot small{display:none}
+.jackpot strong{display:inline-block;background:#fff4c1;border:3px solid var(--ink);border-radius:32px;padding:7px 20px;margin-top:6%;font-size:clamp(16px,5vw,24px);box-shadow:0 4px 0 #493655;rotate:-3deg}
+@keyframes ta-da{0%,8%{opacity:0;scale:.2}20%{opacity:1;scale:1.09}28%,88%{scale:1;opacity:1}100%{scale:.78;opacity:0}}
+
+@keyframes cheer{from{rotate:-6deg}to{rotate:6deg}}
+@keyframes hop{to{transform:translateY(-12%) rotate(5deg)}}
 body.large-board main{width:min(100%,760px)}.large-board .ticket{min-width:548px}.large-board .grid{grid-template-columns:repeat(10,minmax(44px,1fr));gap:6px}.large-board .cell{font-size:clamp(17px,3vw,25px);border-radius:8px}.large-board .letters{gap:6px}.large-board .letter b{font-size:17cqw}.large-board .cell::before{inset:3px}
 @media(min-width:700px){body{padding-top:40px;padding-bottom:40px}.intro{margin-bottom:25px}.ticket-main{padding:22px}.ticket-stub{padding:17px 22px}.large-board .intro-heading h1{font-size:32px}}@media(max-width:360px){body{padding-left:13px;padding-right:13px}.ticket-main{padding:14px}.grid,.letters{gap:5px}.intro-heading{gap:5px}h1{font-size:22px}.intro-actions{gap:2px}.icon-button{width:42px;height:42px}.ticket-stub{padding:14px}.stub-note{font-size:11px}.cell{border-radius:8px}}@media(max-width:520px){.sheet{margin:auto auto 14px;max-height:calc(100svh - 28px);padding:23px}.sheet-head{margin-bottom:16px}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 
@@ -27,6 +40,75 @@ body.large-board main{width:min(100%,760px)}.large-board .ticket{min-width:548px
 
 [hidden]{display:none!important}.cell:disabled{opacity:1;cursor:default}.cell:disabled:not(.free){background:#F7F9F4;border-color:#D9E2D8;transform:none}.selection-panel{margin:18px 0 0}.selection-panel h2{margin:0;font-size:18px;font-weight:600;line-height:1.5}.selection-panel p{margin:4px 0 14px;color:var(--muted);font-size:13px;line-height:1.6}.select-actions{display:flex;gap:9px}.select-actions button{flex:1;min-height:48px;padding:10px 8px;border:1px solid var(--ink);border-radius:10px;font-size:14px;font-weight:500;cursor:pointer}.selection-panel .selection-error{color:var(--red);margin-top:10px}
     
+
+/* Pastel stationery */
+:root{--table:#f2ebff;--ink:#493655;--muted:#695576;--paper:#fffdfa;--red:#ff9cb4;--blue:#91d6ff;--green:#83e0bc;--gold:#ffcf68;--purple:#c4a5ff;--sun:#ffdb6a;--mint:#fff2b8;--display:'Bricolage Grotesque',Tahoma,sans-serif}
+body{background-color:var(--table);background-image:linear-gradient(90deg,#d4b9ff36 50%,transparent 50%),linear-gradient(#d4b9ff36 50%,transparent 50%);background-size:40px 40px;padding: max(14px,env(safe-area-inset-top)) 15px max(24px,env(safe-area-inset-bottom))}
+main{width:min(100%,420px)}
+.intro{margin:0}
+.intro-heading{gap:4px}
+.intro-actions{gap:8px}
+h1{font-size:clamp(21px,6.3vw,27px);font-weight:600}
+.icon-button{background:#fffdfa;border:2px solid var(--ink);box-shadow:0 3px 3px #50396433}
+.icon-button:disabled{opacity:.55}
+.icon-button:hover:not(:disabled){background:#fff2bb}
+button:focus-visible,[tabindex]:focus-visible{outline-color:#7630cb;outline-offset:2px}
+.buddy{position:relative;width:min(57%,212px);margin:-6px auto -14px;z-index:1;pointer-events:none}
+.buddy svg,.letter svg{display:block;width:100%}
+.ticket{border:2.5px solid var(--ink);border-radius:26px;box-shadow:inset 0 -5px #f6dff0,0 5px 1px #664884,0 12px 20px #51387424}
+.ticket-main{padding:4.5% 4% 4%}
+.letters,.grid{gap:2cqw}
+.letters{margin:0 0 3cqw}
+.letter svg{filter:drop-shadow(0 2px 0 #493655)}
+.letter:nth-child(odd) svg{rotate:-5deg}
+.letter:nth-child(even) svg{rotate:5deg}
+.letter small{margin-top:4px;color:var(--muted);font-size:clamp(11px,3.5cqw,14px);font-weight:700}
+.cell,.cell:disabled:not(.free){background:color-mix(in srgb,var(--column) 14%,white);border:1.6px solid color-mix(in srgb,var(--column) 52%,#9985a1);box-shadow:inset 0 -3px #71427e10;border-radius:24%;font-weight:800;font-size:7.4cqw;-webkit-text-fill-color:currentColor}
+.cell:hover:not(:disabled):not(.free):not(.marked){background:color-mix(in srgb,var(--column) 33%,white);border-color:var(--ink)}
+.cell.marked{background:white;color:var(--ink);border-color:transparent;box-shadow:none}
+.cell.marked:before{inset:0;border:2px solid var(--ink);box-shadow:inset 1px 3px #ffffff73,inset 0 -4px #59346d1a}
+.cell.free{background:#fff3bc;border:1.6px solid #e0ad48;box-shadow:none}
+.free-art svg{width:11cqw;rotate:-8deg}
+.free-art span{font-size:clamp(10px,3cqw,13px);margin-top:-3px}
+.cell.winning{background:#fff1a8;border-color:#c58521}
+.cell.winning:before{background:var(--sun)}
+.ticket-stub{background:#fff5f8;border-top:2px dashed #dfcfe0;padding:12px 5% 15px}
+.ticket-stub:before,.ticket-stub:after{display:none}
+.stub-note svg{stroke:var(--ink)}
+body:has(#selectionPanel:not([hidden])) .ticket-stub{display:none}
+.selection-panel{margin-top:24px;text-align:center}
+.selection-panel h2{font-size:21px}
+.selection-panel p{margin:3px auto 13px;font-size:14px;color:var(--ink)}
+.select-actions{gap:12px}
+.select-actions button,.dialog-actions button{display:flex;align-items:center;justify-content:center;gap:7px;border:2px solid var(--ink);border-radius:18px;font-weight:600;font-size:16px;min-height:52px;box-shadow:0 4px 1px var(--ink);transition:transform .15s,box-shadow .15s}
+.select-actions svg,#previous svg{width:21px;height:21px}
+.primary{background:#ff9fbe;color:var(--ink)}
+.primary:hover{background:#ffb9ce}
+.secondary{background:#fffdfa}
+.secondary:hover{background:#fff0ae}
+.select-actions button:active,.dialog-actions button:active{transform:translateY(3px);box-shadow:0 1px var(--ink)}
+#previous{display:flex;margin:12px auto 0;align-items:center;gap:6px;border:0;background:none;color:var(--ink);font-size:14px;min-height:44px;cursor:pointer;text-decoration:underline;text-underline-offset:4px}
+.foot{font-size:13px;color:var(--ink);margin-top:19px}
+body:has(#previous:not([hidden])) .foot{margin-top:0}
+.sheet{border:2px solid var(--ink);box-shadow:0 5px 1px var(--ink);padding:22px 20px 28px}
+.sheet::backdrop{background:#37274fa6}
+.sheet li::marker,.status.win{color:#843b86}
+.sheet .selection-error,.storage-note{color:#a42143}
+.progress-step{height:9px;background:#fffdfa;border:1px solid #927ba4;border-radius:8px}
+.progress-step.filled{background:#48b895;border-color:var(--ink)}
+.last-action{border-color:#baa3cf}
+.large-board .ticket{min-width:540px;box-shadow:none}
+.large-board .ticket-main{padding:15px}
+.large-board .letter svg{max-width:74px;margin:auto}
+.large-board .letter small{display:none}
+.large-board .cell,.large-board .cell:disabled:not(.free){font-size:clamp(17px,3.5cqw,24px);border-radius:12px}
+.large-board .board-scroll{scrollbar-color:#9370b5 var(--table)}
+@media(max-width:360px){body{padding-inline:10px}.intro-actions{gap:4px}.select-actions button,.dialog-actions button{font-size:14px;gap:4px}.selection-panel p{font-size:13px}.buddy{margin-bottom:-11px}}
+@media(min-height:860px){body{padding-top:4svh}}
+@media(prefers-reduced-motion:no-preference){
+ .cell.stamped{animation:pop .32s ease-out}
+ @keyframes pop{0%{scale:.76;rotate:-8deg}55%{scale:1.08}100%{scale:1}}
+}
   </style>
 </head>
 <body>
@@ -39,12 +121,19 @@ body.large-board main{width:min(100%,760px)}.large-board .ticket{min-width:548px
           <button class="icon-button" id="rulesButton" type="button" aria-label="ดูกติกาการเล่น" title="กติกาการเล่น" aria-haspopup="dialog" aria-controls="rulesDialog"><span class="help-glyph" aria-hidden="true">?</span></button>
         </div>
       </div>
-      <p>ฟังเลขจากคนจับ แล้วแตะช่องบนกระดาน</p>
+<div class="buddy" aria-hidden="true"><svg viewBox="0 0 240 103">
+<g stroke="#493655" stroke-width="2.6" stroke-linejoin="round">
+<path d="M7 93Q3 74 22 74Q28 49 53 63Q66 46 85 63H158Q177 40 191 64Q212 58 216 77Q235 75 233 93Z" fill="#fffaff"/>
+<path d="M57 13Q59 28 70 29Q59 30 57 44Q55 30 44 29Q55 28 57 13ZM207 36Q208 46 217 47Q208 48 207 58Q206 48 198 47Q206 46 207 36Z" fill="#ffdf74"/>
+<path d="M175 23C167 10 153 26 179 38C199 16 180 11 175 23Z" fill="#ff9abb"/>
+<circle cx="28" cy="50" r="4" fill="#8ddedb"/></g>
+<g class="friend" transform="translate(70 0)"><path d="M43 10Q50 -2 57 10L68 28 89 32Q102 35 93 46L78 62 81 84Q82 96 69 91L50 81 30 91Q17 96 19 82L22 62 7 46Q-2 35 11 32L32 28Z" fill="#ffda65" stroke="#493655" stroke-width="4"/><path d="M11 43Q8 38 15 38L35 34 47 13" stroke="#fff5ba" stroke-width="5" fill="none" stroke-linecap="round"/><g fill="#ff9294"><ellipse cx="29" cy="57" rx="7" ry="4"/><ellipse cx="71" cy="57" rx="7" ry="4"/></g><g fill="#493655"><ellipse cx="35" cy="47" rx="4" ry="6"/><ellipse class="eye" cx="65" cy="47" rx="4" ry="6"/></g><path d="M44 54Q50 64 56 54" fill="none" stroke="#493655" stroke-width="4" stroke-linecap="round"/></g>
+<g fill="#ffdf79" stroke="#493655" stroke-width="3"><rect x="82" y="77" width="24" height="22" rx="11"/><rect x="134" y="77" width="24" height="22" rx="11"/></g></svg></div>
     </header>
     
     <section class="ticket" aria-label="กระดานบิงโกของคุณ">
       <div class="ticket-main">
-        <div class="letters" aria-hidden="true"><div class="letter"><b>B</b><small>1–15</small></div><div class="letter"><b>I</b><small>16–30</small></div><div class="letter"><b>N</b><small>31–45</small></div><div class="letter"><b>G</b><small>46–60</small></div><div class="letter"><b>O</b><small>61–75</small></div></div>
+        <div class="letters" aria-hidden="true"><div class="letter"><svg viewBox="0 0 64 68" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M15 53V12H32C50 12 50 32 32 32H16M32 32C52 32 52 53 32 53H15" stroke="#493655" stroke-width="18"/><path d="M15 53V12H32C50 12 50 32 32 32H16M32 32C52 32 52 53 32 53H15" stroke="currentColor" stroke-width="13"/><path d="M13 18V13H19" stroke="#fff" opacity=".85" stroke-width="3"/></svg><small>1–15</small></div><div class="letter"><svg viewBox="0 0 64 68" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H45M32 12V53M19 53H45" stroke="#493655" stroke-width="18"/><path d="M19 12H45M32 12V53M19 53H45" stroke="currentColor" stroke-width="13"/><path d="M19 10H27" stroke="#fff" opacity=".85" stroke-width="3"/></svg><small>16–30</small></div><div class="letter"><svg viewBox="0 0 64 68" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M14 53V12L50 53V12" stroke="#493655" stroke-width="18"/><path d="M14 53V12L50 53V12" stroke="currentColor" stroke-width="13"/><path d="M12 20V13" stroke="#fff" opacity=".85" stroke-width="3"/></svg><small>31–45</small></div><div class="letter"><svg viewBox="0 0 64 68" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M47 17C35 5 13 11 13 32C13 53 35 59 50 48V34H35" stroke="#493655" stroke-width="18"/><path d="M47 17C35 5 13 11 13 32C13 53 35 59 50 48V34H35" stroke="currentColor" stroke-width="13"/><path d="M17 20Q21 14 27 13" stroke="#fff" opacity=".85" stroke-width="3"/></svg><small>46–60</small></div><div class="letter"><svg viewBox="0 0 64 68" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M51 32C51 3 13 3 13 32S51 61 51 32Z" stroke="#493655" stroke-width="18"/><path d="M51 32C51 3 13 3 13 32S51 61 51 32Z" stroke="currentColor" stroke-width="13"/><path d="M16 20Q19 14 25 12" stroke="#fff" opacity=".85" stroke-width="3"/></svg><small>61–75</small></div></div>
         <div class="grid" id="grid" role="group" aria-label="ตัวเลขบิงโก"></div>
       </div>
       <div class="ticket-stub">
@@ -55,11 +144,12 @@ body.large-board main{width:min(100%,760px)}.large-board .ticket{min-width:548px
     
     <section class="selection-panel" id="selectionPanel" aria-labelledby="selectionTitle">
       <h2 id="selectionTitle">ถูกใจใบนี้ไหม?</h2>
-      <p>รีเฟรชหรือสุ่มดูใบอื่นได้ไม่จำกัด ก่อนยืนยันยังแตะเลขไม่ได้</p>
+      <p>สุ่มได้ไม่จำกัด ล็อกใบที่ชอบแล้วเริ่มแตะเลขได้เลย</p>
       <div class="select-actions">
-        <button class="secondary" id="rerollButton" type="button">สุ่มดูใบอื่น</button>
-        <button class="primary" id="chooseButton" type="button" aria-haspopup="dialog" aria-controls="chooseDialog">ยืนยันใช้ใบนี้</button>
+        <button class="secondary" id="rerollButton" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10a8 8 0 1 0-2 7M20 4v6h-6"/></svg>สุ่มใบใหม่</button>
+        <button class="primary" id="chooseButton" type="button" aria-haspopup="dialog" aria-controls="chooseDialog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="12" rx="4"/><path d="M7 10V7a5 5 0 0 1 10 0v3M12 15v2"/></svg>ล็อกใบนี้</button>
       </div>
+      <button id="previous" type="button" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 5-5 5 5 5M3 10h10a7 7 0 0 1 7 7v2"/></svg>กลับไปดูใบก่อนหน้า</button>
     </section>
     <section id="gameProgress" hidden class="progress-section" aria-label="ความคืบหน้าของแนวที่ใกล้บิงโกที่สุด">
       <div class="progress-row"><div class="status" id="status" role="status" aria-live="polite"></div><span class="progress-count" id="progressCount" aria-hidden="true"></span></div>
@@ -67,15 +157,15 @@ body.large-board main{width:min(100%,760px)}.large-board .ticket{min-width:548px
       <p class="progress-caption" id="progressCaption"></p>
     </section>
     <div class="last-action" id="lastAction" hidden><span id="actionText" role="status" aria-live="polite">แตะเลขที่คนจับประกาศได้เลย</span><button class="undo-button" id="undoButton" type="button" disabled aria-label="ย้อนกลับการทำเครื่องหมายล่าสุด"><svg  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 5-5 5 5 5M3 10h10a7 7 0 0 1 7 7v2"/></svg>ย้อนกลับ</button></div>
-    <p class="foot"><svg  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><span id="footText">ก่อนยืนยัน เลือกใบใหม่ได้ไม่จำกัด</span></p>
+    <div class="select-actions" style="margin-top:14px"><button id="switchCard" type="button" class="secondary" hidden>เปลี่ยนใบ</button></div>
     <p class="storage-note" id="storageNote" hidden>เบราว์เซอร์ไม่อนุญาตให้บันทึก กระดานอาจหายเมื่อปิดหน้าเว็บ</p>
   </main>
   <dialog class="sheet" id="rulesDialog" aria-labelledby="rulesTitle">
     <div class="sheet-head"><h2 id="rulesTitle">กติกาการเล่น</h2><form method="dialog"><button class="icon-button" aria-label="ปิดกติกา" autofocus><svg  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></form></div>
     <ol>
-      <li><strong>เลือกกระดานที่ถูกใจ</strong>รีเฟรชหน้าเว็บหรือกด “สุ่มดูใบอื่น” เพื่อรับกระดานใหม่ได้ไม่จำกัด ช่วงนี้ยังแตะเลขเพื่อทำเครื่องหมายไม่ได้</li>
-      <li><strong>ยืนยันก่อนเริ่มเล่น</strong>กด “ยืนยันใช้ใบนี้” แล้วกด “ยืนยันและล็อกใบ” ในกล่องยืนยันอีกครั้ง จึงจะเริ่มแตะเลขเพื่อทำเครื่องหมายได้ หากยังไม่แน่ใจให้กด “เลือกต่อ”</li>
-      <li><strong>ใบเดียวตลอดวัน</strong>เมื่อยืนยันกระดานสำเร็จ วันนี้จะใช้ได้เฉพาะใบนี้ แม้รีเฟรชหรือเปิดใหม่ในเบราว์เซอร์เดิม ปุ่มล้างเลขและย้อนกลับไม่ปลดล็อกใบ เมื่อถึงเวลา 00:00 น. ของวันใหม่ตามเวลาประเทศไทย จึงเลือกและยืนยันใบใหม่ได้</li>
+      <li><strong>เลือกกระดานที่ถูกใจ</strong>กด “สุ่มใบใหม่” ได้ไม่จำกัด หรือย้อนดูได้สูงสุด 30 ใบที่เพิ่งสุ่ม ก่อนล็อกใบยังแตะเลขไม่ได้</li>
+      <li><strong>ยืนยันก่อนเริ่มเล่น</strong>กด “ล็อกใบนี้” แล้วกด “ยืนยันและล็อกใบ” ในกล่องยืนยันอีกครั้ง จึงจะเริ่มแตะเลขเพื่อทำเครื่องหมายได้ หากยังไม่แน่ใจให้กด “เลือกต่อ”</li>
+      <li><strong>เปลี่ยนใบได้ทุกเมื่อ</strong>กด “เปลี่ยนใบ” เพื่อดูใบใหม่ หรือกด “กลับไปเล่นใบเดิม” เพื่อเล่นต่อ เมื่อยืนยันใบใหม่แล้ว ใบเดิมและเลขที่แตะไว้จะถูกแทนที่</li>
       <li><strong>ฟังแล้วแตะเลขให้ตรง</strong>ผู้จัดกิจกรรมสุ่มประกาศเลขทีละหมายเลข หากมีเลขนั้นให้แตะช่องเพื่อทำเครื่องหมาย แตะซ้ำหรือกดย้อนกลับได้หากกดผิด ช่องดาวตรงกลางเป็นช่องฟรี นับให้แล้วตั้งแต่เริ่ม</li>
       <li><strong>ครบแนวแล้วพูดว่า “บิงโก!”</strong>เมื่อครบ 5 ช่องในแนวนอน แนวตั้ง หรือแนวทแยง ให้พูดว่า “บิงโก!” และแจ้งผู้จัดกิจกรรมเพื่อตรวจสอบ ปุ่มล้างเลขจะล้างเฉพาะเครื่องหมาย ไม่เปลี่ยนกระดานที่ล็อกไว้</li>
     </ol>
@@ -87,17 +177,15 @@ body.large-board main{width:min(100%,760px)}.large-board .ticket{min-width:548px
     <div class="dialog-actions"><form method="dialog" style="display:contents"><button class="secondary" autofocus>เก็บไว้ก่อน</button></form><button class="primary" id="confirmClear" type="button">ล้างเลขที่เลือก</button></div>
   </dialog>
   <dialog class="sheet" id="chooseDialog" aria-labelledby="chooseTitle" aria-describedby="chooseDescription">
-    <div class="sheet-head"><h2 id="chooseTitle">ยืนยันใช้ใบนี้?</h2></div>
-    <p id="chooseDescription">เมื่อยืนยันแล้ว จะเปลี่ยนกระดานไม่ได้จนจบวันนี้ตามเวลาประเทศไทย แม้รีเฟรชหรือปิดแล้วเปิดใหม่ก็จะได้ใบนี้</p>
+    <div class="sheet-head"><h2 id="chooseTitle">ล็อกใบนี้?</h2></div>
+    <p id="chooseDescription"></p>
     <div class="dialog-actions"><form method="dialog" style="display:contents"><button class="secondary" autofocus>เลือกต่อ</button></form><button class="primary" id="confirmChoose" type="button">ยืนยันและล็อกใบ</button></div>
-    <p class="selection-error" id="chooseError" role="alert" hidden></p>
   </dialog>
   <script>
 (() => {
   const SIZE = 5;
   const TOTAL = SIZE * SIZE;
   const KEY = 'lock';
-  const OLD_KEY = 'คืนนี้-bingo-card-v1';
   const FREE = SIZE === 5 ? 12 : -1;
   const grid = document.getElementById('grid');
   const status = document.getElementById('status');
@@ -105,18 +193,13 @@ body.large-board main{width:min(100%,760px)}.large-board .ticket{min-width:548px
   const undoButton = document.getElementById('undoButton');
   const actionText = document.getElementById('actionText');
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-  const freeArt = `<span class="free-art" aria-hidden="true"><svg viewBox="0 0 64 58" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="m32 4 9 15 17 4-11 13 1 17-16-7-16 7 1-17L6 23l17-4L32 4Z" fill="#F3C969" stroke="#17243B" stroke-width="2.5" stroke-linejoin="round"/><path d="M24 29v3m16-3v3m-13 5c3 4 7 4 10 0" stroke="#17243B" stroke-width="2.5" stroke-linecap="round"/><path d="m3 9 3 3m52-3-3 3" stroke="#17243B" stroke-width="2" stroke-linecap="round"/></svg><span>ฟรี</span></span>`;
+  const freeArt = `<span class="free-art" aria-hidden="true"><svg viewBox="0 0 100 100"><path d="M43 10Q50 -2 57 10L68 28 89 32Q102 35 93 46L78 62 81 84Q82 96 69 91L50 81 30 91Q17 96 19 82L22 62 7 46Q-2 35 11 32L32 28Z" fill="#ffda65" stroke="#493655" stroke-width="4"/><path d="M11 43Q8 38 15 38L35 34 47 13" stroke="#fff5ba" stroke-width="5" fill="none" stroke-linecap="round"/><g fill="#ff9294"><ellipse cx="29" cy="57" rx="7" ry="4"/><ellipse cx="71" cy="57" rx="7" ry="4"/></g><g fill="#493655"><ellipse cx="35" cy="47" rx="4" ry="6"/><ellipse class="eye" cx="65" cy="47" rx="4" ry="6"/></g><path d="M44 54Q50 64 56 54" fill="none" stroke="#493655" stroke-width="4" stroke-linecap="round"/></svg><span>ฟรี</span></span>`;
   const history = [];
   const lines = [];
   for (let r = 0; r < SIZE; r++) lines.push(Array.from({length: SIZE}, (_, c) => r * SIZE + c));
   for (let c = 0; c < SIZE; c++) lines.push(Array.from({length: SIZE}, (_, r) => r * SIZE + c));
   lines.push(Array.from({length: SIZE}, (_, i) => i * SIZE + i), Array.from({length: SIZE}, (_, i) => i * SIZE + SIZE - 1 - i));
-  let card, cardDate, confirmed = false, celebratedLines = 0;
-  const dateFormatter = new Intl.DateTimeFormat('en-CA', {timeZone: 'Asia/Bangkok', year: 'numeric', month: '2-digit', day: '2-digit'});
-  function today() {
-    const parts = dateFormatter.formatToParts(new Date());
-    return ['year', 'month', 'day'].map(type => parts.find(part => part.type === type).value).join('-');
-  }
+  let card, activeCard, confirmed = false, celebratedLines = 0;
   function shuffle(nums) {
     for (let i = nums.length - 1; i > 0; i--) {
       const j = Math.floor(Math.random() * (i + 1));
@@ -149,7 +232,7 @@ body.large-board main{width:min(100%,760px)}.large-board .ticket{min-width:548px
   function save() {
     if (!confirmed) return false;
     try {
-      localStorage.setItem(KEY, JSON.stringify({date: cardDate, card, confirmed: true}));
+      localStorage.setItem(KEY, JSON.stringify({card, confirmed: true}));
       document.getElementById('storageNote').hidden = true;
       return true;
     } catch (_) {
@@ -161,61 +244,64 @@ body.large-board main{width:min(100%,760px)}.large-board .ticket{min-width:548px
     history.length = 0;
     actionText.textContent = 'แตะเลขที่คนจับประกาศได้เลย';
   }
-  function migrateStorage() {
+  function readActive() {
     try {
-      const previous = localStorage.getItem(OLD_KEY);
-      if (previous === null) return;
-      const current = localStorage.getItem(KEY);
-      let oldRecord, newRecord;
-      try { oldRecord = JSON.parse(previous); } catch (_) {}
-      try { newRecord = JSON.parse(current); } catch (_) {}
-      const valid = record => validCard(Array.isArray(record) ? record : record?.card);
-      const usePrevious = valid(oldRecord) && (!valid(newRecord) ||
-        (oldRecord.date === today() && newRecord?.date !== today()));
-      if (usePrevious) localStorage.setItem(KEY, previous);
-      // Only remove the old name after copying successfully or keeping a valid newer record.
-      if (usePrevious || valid(newRecord) || !valid(oldRecord)) localStorage.removeItem(OLD_KEY);
-    } catch (_) {
-      document.getElementById('storageNote').hidden = false;
-    }
-  }
-  function readConfirmed(date) {
-    let saved;
-    try { saved = JSON.parse(localStorage.getItem(KEY)); } catch (_) { return null; }
-    if (!saved || (saved.date !== date && !Array.isArray(saved))) return null;
-    const value = Array.isArray(saved) ? saved : saved.card;
-    if (!validCard(value)) return null;
-    if (saved.confirmed === true) return {date, card: value};
-    // Preserve cards already played before confirmation was introduced.
-    if (saved.confirmed === undefined && value.some((item, i) => item.marked && i !== FREE)) {
-      return {date, card: value, legacy: true};
-    }
+      const saved = JSON.parse(localStorage.getItem(KEY));
+      if (saved?.confirmed && validCard(saved.card)) return saved.card;
+    } catch {}
     return null;
   }
-  function loadDailyCard() {
-    const date = today();
-    const saved = readConfirmed(date);
-    confirmed = !!saved;
-    card = saved ? saved.card : makeCard();
-    cardDate = date;
+  const switchCard = document.getElementById('switchCard');
+  const previews = [];
+  const previous = document.getElementById('previous');
+  function animateDeal(locked = false) {
+    if (reducedMotion.matches) return;
+    const options = {duration:420, easing:'ease-out'};
+    const buddy = document.querySelector('.friend');
+    buddy.animate([{translate:'0 0'}, {translate:'0 -10px'}, {translate:'0 0'}],options);
+    const eye = buddy.querySelector('.eye');
+    eye.style.transformOrigin = '65px 47px';
+    eye.animate([{scale:'1 1'}, {scale:'1 .12'}, {scale:'1 1'}],options);
+    if (locked) {
+      document.querySelector('.ticket').animate([{scale:1},{scale:.975},{scale:1}],options);
+      return;
+    }
+    Array.from(grid.children).forEach((item,i) => {
+      item.animate([{transform:'rotateX(78deg)',opacity:.3},{transform:'none',opacity:1}],
+        {duration:240,delay:(i%SIZE+Math.floor(i/SIZE))*12,easing:'ease-out',fill:'backwards'});
+    });
+    document.querySelector('#rerollButton svg').animate([{rotate:'0deg'},{rotate:'360deg'}], options);
+  }
+  previous.addEventListener('click', () => {
+    if (confirmed || !previews.length) return;
+    card = previews.pop();
+    grid.replaceChildren();
+    draw();
+    animateDeal();
+    if (previous.hidden) document.getElementById('rerollButton').focus({preventScroll:true});
+  });
+  function showCard(value) {
+    confirmed = !!value;
+    card = value || makeCard();
     celebratedLines = 0;
     resetHistory();
     document.querySelector('.confetti')?.remove();
     grid.replaceChildren();
-    if (saved?.legacy) save();
     draw();
   }
-  function refreshDay() {
-    if (cardDate === today() && (confirmed || !readConfirmed(cardDate))) return false;
-    for (const dialog of document.querySelectorAll('dialog[open]')) dialog.close();
-    loadDailyCard();
-    return true;
-  }
+  switchCard.addEventListener('click', () => {
+    showCard(confirmed ? null : activeCard);
+    animateDeal(confirmed);
+    document.querySelector('.ticket').scrollIntoView({block:'nearest'});
+  });
   function addHistory(action) {
     history.push(action);
     if (history.length > 100) history.shift();
   }
   function draw(changedIndex) {
+    if (confirmed) previews.length = 0;
+    previous.hidden = !previews.length;
+    document.querySelector('h1').textContent = confirmed ? 'ฟังแล้วแตะเลขเลย!' : 'พร้อมเล่นหรือยัง?';
     const complete = lines.filter(line => line.every(i => card[i].marked));
     const winning = new Set(complete.flat());
     card.forEach((item, i) => {
@@ -226,7 +312,7 @@ body.large-board main{width:min(100%,760px)}.large-board .ticket{min-width:548px
         if (i === FREE) button.innerHTML = freeArt;
         else button.textContent = item.n;
         button.addEventListener('click', () => {
-          if (refreshDay() || !confirmed || i === FREE) return;
+          if (!confirmed || i === FREE) return;
           addHistory({kind: 'cell', index: i, before: card[i].marked});
           card[i].marked = !card[i].marked;
           actionText.textContent = (card[i].marked ? 'แต้มเลข ' : 'ยกเลิกเลข ') + card[i].n + ' แล้ว';
@@ -260,40 +346,110 @@ body.large-board main{width:min(100%,760px)}.large-board .ticket{min-width:548px
     document.getElementById('selectionPanel').hidden = confirmed;
     document.getElementById('gameProgress').hidden = !confirmed;
     document.getElementById('lastAction').hidden = !confirmed;
-    document.getElementById('footText').textContent = confirmed ? 'ล็อกใบของวันนี้แล้ว เปิดกลับมายังได้ใบเดิม' : 'ก่อนยืนยัน เลือกใบใหม่ได้ไม่จำกัด';
-    if (changedIndex !== undefined && complete.length > celebratedLines) celebrate(complete.length);
+    switchCard.hidden = !activeCard;
+    switchCard.textContent = confirmed ? 'เปลี่ยนใบ' : 'กลับไปเล่นใบเดิม';
+    if (changedIndex !== undefined && complete.length > celebratedLines) celebrate(complete, changedIndex);
     celebratedLines = Math.max(celebratedLines, complete.length);
   }
-  function celebrate(lineCount) {
+  function celebrate(complete, tapped) {
     if (reducedMotion.matches || document.hidden) return;
     document.querySelector('.confetti')?.remove();
-    const shower = document.createElement('div');
-    shower.className = 'confetti';
-    shower.setAttribute('aria-hidden', 'true');
-    const colors = ['#F2CD70', '#A9D7B4', '#FFFEFA', '#D97879', '#8BA4FF', '#C8A4E8'];
-    for (let i = 0; i < 100; i++) {
-      const piece = document.createElement('i');
-      piece.style.left = Math.random() * 100 + '%';
-      piece.style.background = colors[i % colors.length];
-      piece.style.animationDelay = Math.random() * 750 + 'ms';
-      piece.style.width = 5 + Math.random() * 7 + 'px';
-      piece.style.height = 8 + Math.random() * 10 + 'px';
-      piece.style.borderRadius = i % 3 === 0 ? '50%' : '2px';
-      piece.style.setProperty('--duration', 2100 + Math.random() * 1000 + 'ms');
-      piece.style.setProperty('--drift', (Math.random() - .5) * 300 + 'px');
-      piece.style.setProperty('--turn', (Math.random() - .5) * 1440 + 'deg');
-      shower.append(piece);
+    const wave = new Set();
+    for (const line of complete) {
+      if (!line.includes(tapped)) continue;
+      line.forEach((index, step) => {
+        if (wave.has(index)) return;
+        wave.add(index);
+        grid.children[index].animate([
+          {scale:1}, {scale:1.16,background:'#fff',boxShadow:'0 0 22px 6px #ffce48'}, {scale:1}
+        ], {duration:460,delay:step*340/(SIZE-1),easing:'ease-out'});
+      });
     }
-    const label = document.createElement('div');
-    label.className = 'celebration-label';
-    const heading = document.createElement('strong');
-    heading.textContent = 'BINGO!';
-    const detail = document.createElement('span');
-    detail.textContent = 'ครบ ' + lineCount + ' แนวแล้ว! แจ้งผู้จัดได้เลย';
-    label.append(heading, detail);
-    shower.append(label);
-    document.body.append(shower);
-    window.setTimeout(() => shower.remove(), 4000);
+    const layer = document.createElement('div');
+    layer.className = 'confetti';
+    layer.setAttribute('aria-hidden','true');
+    const canvas = document.createElement('canvas');
+    const prize = document.createElement('div');
+    prize.className = 'jackpot';
+    const letters = document.querySelector('.ticket .letters').cloneNode(true);
+    Array.from(letters.children).forEach((letter,i) => letter.style.animationDelay = -i*.14 + 's');
+    const message = document.createElement('strong');
+    message.textContent = 'บิงโก! ครบ ' + complete.length + ' แนวแล้ว';
+    prize.append(document.querySelector('.intro .buddy').cloneNode(true), letters, message);
+    layer.append(canvas,prize);
+    document.body.append(layer);
+    setTimeout(() => layer.remove(),4000);
+    const ctx = canvas.getContext('2d');
+    if (!ctx) return;
+    const w = layer.clientWidth, h = layer.clientHeight;
+    const density = Math.min(devicePixelRatio,2);
+    canvas.width = w*density;
+    canvas.height = h*density;
+    ctx.scale(density,density);
+    ctx.lineCap = 'round';
+    const colors = ['#ff91c1','#fff799','#93fbd7','#aae9ff','#fff','#d6afff','#ffc14d'];
+    const sparks = [];
+    const bursts = [[0,.5,.47],[.42,.17,.24],[.72,.84,.18],[1.1,.76,.76],
+      [1.52,.16,.68],[1.95,.47,.15],[2.35,.13,.36],[2.48,.87,.42],[2.78,.52,.71]];
+    const radius = Math.min(w*.42,h*.32,280);
+    function burst(x,y,time) {
+      for (let i=0;i<46;i++) {
+        const angle = i*2*Math.PI/46;
+        const speed = radius*(.45+Math.random()*.78);
+        sparks.push({time,x:x*w,y:y*h,vx:Math.cos(angle)*speed,vy:Math.sin(angle)*speed,
+          color:colors[i%colors.length],star:i%5===0});
+      }
+    }
+    const paper = Array.from({length:115},(_,i)=>({
+      x:Math.random()*w,delay:Math.random()*1.6,speed:(.38+Math.random()*.29)*h,
+      spin:Math.random()*9+3,color:colors[i%colors.length]
+    }));
+    const start = performance.now();
+    function paint(now) {
+      if (!layer.isConnected) return;
+      const t = (now-start)/1000;
+      if (t>=4 || reducedMotion.matches) {layer.remove();return;}
+      ctx.clearRect(0,0,w,h);
+      while (bursts.length && t>=bursts[0][0]) {
+        const [time,x,y] = bursts.shift();
+        burst(x,y,time);
+      }
+      for (const p of sparks) {
+        const age = t-p.time;
+        if (age>1.12) continue;
+        const distance = 1-Math.exp(-3*age);
+        const x = p.x+p.vx*distance, y = p.y+p.vy*distance+74*age*age;
+        ctx.globalAlpha = Math.min(1,(1.12-age)*1.8);
+        ctx.fillStyle = ctx.strokeStyle = p.color;
+        ctx.beginPath();
+        if (p.star) {
+          const size = 6+6*Math.sin(age*10)**2;
+          for(let k=0;k<8;k++){
+            const a=k*Math.PI/4, r=k%2?size*.27:size;
+            ctx.lineTo(x+Math.cos(a)*r,y+Math.sin(a)*r);
+          }
+          ctx.fill();
+        } else {
+          const tail = Math.min(distance,.21*(1-distance));
+          ctx.lineWidth = 3.5-age*2;
+          ctx.moveTo(x-p.vx*tail,y-p.vy*tail-age*6);
+          ctx.lineTo(x,y);
+          ctx.stroke();
+        }
+      }
+      ctx.globalAlpha = Math.min(1,4-t);
+      for(const p of paper) {
+        if (t<p.delay) continue;
+        ctx.save();
+        ctx.translate(p.x+32*Math.sin(t*3+p.spin), (t-p.delay)*p.speed-12);
+        ctx.rotate(p.spin*t);
+        ctx.fillStyle=p.color;
+        ctx.fillRect(-4,-7,8,14*Math.cos(t*p.spin));
+        ctx.restore();
+      }
+      requestAnimationFrame(paint);
+    }
+    requestAnimationFrame(paint);
   }
   function openDialog(id) {
     document.getElementById(id).showModal();
@@ -311,12 +467,12 @@ body.large-board main{width:min(100%,760px)}.large-board .ticket{min-width:548px
   }
   document.getElementById('rulesButton').addEventListener('click', () => openDialog('rulesDialog'));
   clearButton.addEventListener('click', () => {
-    if (refreshDay() || !confirmed || !card.some((item, i) => item.marked && i !== FREE)) return;
+    if (!confirmed || !card.some((item, i) => item.marked && i !== FREE)) return;
     openDialog('clearDialog');
   });
   document.getElementById('confirmClear').addEventListener('click', () => {
     document.getElementById('clearDialog').close();
-    if (refreshDay() || !confirmed) return;
+    if (!confirmed) return;
     addHistory({kind: 'clear', before: card.map(item => item.marked)});
     card.forEach((item, i) => { item.marked = i === FREE; });
     celebratedLines = 0;
@@ -325,7 +481,7 @@ body.large-board main{width:min(100%,760px)}.large-board .ticket{min-width:548px
     save(); draw();
   });
   undoButton.addEventListener('click', () => {
-    if (refreshDay() || !confirmed) return;
+    if (!confirmed) return;
     const action = history.pop();
     if (!action) return;
     if (action.kind === 'clear') card.forEach((item, i) => { item.marked = action.before[i]; });
@@ -335,69 +491,42 @@ body.large-board main{width:min(100%,760px)}.large-board .ticket{min-width:548px
     save(); draw();
   });
   document.getElementById('rerollButton').addEventListener('click', () => {
-    if (refreshDay() || confirmed) return;
-    loadDailyCard();
+    if (confirmed) return;
+    previews.push(card);
+    if (previews.length > 30) previews.shift();
+    showCard(null);
+    animateDeal();
   });
   document.getElementById('chooseButton').addEventListener('click', () => {
-    if (refreshDay() || confirmed) return;
-    document.getElementById('chooseError').hidden = true;
+    if (confirmed) return;
+    document.getElementById('chooseDescription').textContent = activeCard
+      ? 'ใบใหม่จะแทนที่ใบเดิมและล้างเลขที่เคยแตะไว้ ต้องการใช้ใบนี้ไหม?'
+      : 'ยืนยันเพื่อเริ่มแตะเลข คุณเปลี่ยนใบได้ทุกเมื่อ';
     openDialog('chooseDialog');
   });
-  document.getElementById('confirmChoose').addEventListener('click', async () => {
-    const button = document.getElementById('confirmChoose');
-    const candidate = card;
-    const candidateDate = cardDate;
-    button.disabled = true;
-    const commit = () => {
-      if (refreshDay() || confirmed || card !== candidate || cardDate !== candidateDate) return;
-      const saved = readConfirmed(today());
-      if (saved) { loadDailyCard(); document.getElementById('chooseDialog').close(); return; }
-      confirmed = true;
-      if (!save()) {
-        confirmed = false;
-        const error = document.getElementById('chooseError');
-        error.textContent = 'บันทึกการยืนยันไม่ได้ กรุณาอนุญาตให้เบราว์เซอร์บันทึกข้อมูล แล้วลองอีกครั้ง';
-        error.hidden = false;
-        draw();
-        return;
-      }
-      document.getElementById('chooseDialog').close();
-      resetHistory();
-      actionText.textContent = 'ล็อกใบนี้แล้ว เริ่มแตะเลขได้เลย';
-      draw();
-    };
-    try {
-      if (window.navigator?.locks?.request) await window.navigator.locks.request(KEY + '-confirm', commit);
-      else commit();
-    } catch (_) {
-      const error = document.getElementById('chooseError');
-      error.textContent = 'ยังยืนยันใบไม่ได้ กรุณาลองอีกครั้ง';
-      error.hidden = false;
-    } finally {
-      button.disabled = false;
-    }
-  });
-  window.addEventListener('focus', refreshDay);
-  document.addEventListener('visibilitychange', () => { if (!document.hidden) refreshDay(); });
-  window.setInterval(() => { if (!document.hidden) refreshDay(); }, 1000);
-  window.addEventListener('storage', event => {
-    if (event.key !== KEY || !event.newValue) return;
-    let saved;
-    try { saved = JSON.parse(event.newValue); } catch (_) { return; }
-    if (saved?.date !== today() || saved.confirmed !== true || !validCard(saved.card)) return;
-    if (!confirmed) {
-      for (const dialog of document.querySelectorAll('dialog[open]')) dialog.close();
-    }
+  document.getElementById('confirmChoose').addEventListener('click', () => {
+    if (confirmed) return;
     confirmed = true;
-    cardDate = saved.date;
-    card = saved.card;
+    activeCard = card;
+    save();
+    document.getElementById('chooseDialog').close();
     resetHistory();
-    if (!card.some((item, i) => item.marked && i !== FREE)) celebratedLines = 0;
-    grid.replaceChildren();
     draw();
+    animateDeal(true);
   });
-  migrateStorage();
-  loadDailyCard();
+  window.addEventListener('storage', event => {
+    if (event.key !== KEY) return;
+    activeCard = readActive();
+    if (confirmed || !activeCard) {
+      for (const dialog of document.querySelectorAll('dialog[open]')) dialog.close();
+      showCard(activeCard);
+    } else {
+      document.getElementById('chooseDialog').close();
+      draw();
+    }
+  });
+  activeCard = readActive();
+  showCard(activeCard);
 })();
 </script>
 </body>
